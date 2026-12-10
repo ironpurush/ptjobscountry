@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pentester Career Decision — Country Comparison (Sagar Jondhale)</title>
+<style>
+  :root{
+    --bg:#0f172a; --card:#1e293b; --card2:#16202f; --border:#334155;
+    --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --gold:#fbbf24;
+    --green:#4ade80; --red:#f87171; --orange:#fb923c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.6;padding:24px;font-size:15px}
+  .wrap{max-width:1400px;margin:0 auto}
+  header{text-align:center;padding:36px 20px;background:linear-gradient(135deg,#1e3a8a,#0f172a);
+    border-radius:16px;margin-bottom:28px;border:1px solid var(--border)}
+  header h1{font-size:1.9rem;color:#fff;margin-bottom:8px}
+  header p{color:var(--muted);max-width:900px;margin:0 auto}
+  header .badge{display:inline-block;background:var(--accent);color:#0f172a;font-weight:700;
+    padding:4px 14px;border-radius:20px;margin-top:14px;font-size:.85rem}
+  h2{font-size:1.45rem;color:var(--accent);margin:40px 0 6px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+  h3{font-size:1.1rem;color:var(--gold);margin:26px 0 8px}
+  .sub{color:var(--muted);margin-bottom:16px;font-size:.9rem}
+  .tablebox{overflow-x:auto;border-radius:12px;border:1px solid var(--border);margin:14px 0;background:var(--card)}
+  table{border-collapse:collapse;width:100%;min-width:1000px}
+  th,td{padding:10px 12px;border:1px solid var(--border);text-align:left;vertical-align:top;font-size:.87rem}
+  th{background:#0b2540;color:#fff;position:sticky;top:0;white-space:nowrap}
+  tr:nth-child(even){background:var(--card2)}
+  tr:hover{background:#24344d}
+  td:first-child{font-weight:600;color:var(--accent);white-space:nowrap}
+  .gold td:first-child{color:var(--gold)}
+  .note{background:#12331f;border-left:4px solid var(--green);padding:12px 16px;border-radius:8px;
+    margin:14px 0;color:#bbf7d0;font-size:.9rem}
+  .note b{color:#fff}
+  .warn{background:#3a1d1d;border-left:4px solid var(--red);padding:12px 16px;border-radius:8px;
+    margin:14px 0;color:#fecaca;font-size:.9rem}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:900px){.grid2{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:14px 0}
+  .card h4{margin-bottom:8px;font-size:1.05rem}
+  .card ul{margin:8px 0 8px 20px}
+  .card li{margin:4px 0;font-size:.9rem}
+  .flag{font-size:1.2rem}
+  .good{color:var(--green);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .mid{color:var(--orange);font-weight:700}
+  .money{color:var(--gold);font-weight:700}
+  .big{font-size:1.05rem;font-weight:700}
+  .conclusion{background:linear-gradient(135deg,#12331f,#0f172a);border:2px solid var(--green);
+    border-radius:16px;padding:26px;margin-top:44px}
+  .conclusion h2{border:none;color:var(--green);margin-top:0}
+  .pick{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}
+  @media(max-width:900px){.pick{grid-template-columns:1fr}}
+  .pickcard{background:var(--card);border-radius:12px;padding:20px;border:1px solid var(--border)}
+  .pickcard.first{border:2px solid var(--gold)}
+  .pickcard h4{font-size:1.2rem;margin-bottom:8px}
+  .stage{background:var(--card);border-left:4px solid var(--accent);padding:14px 18px;border-radius:8px;margin:12px 0}
+  .stage b{color:var(--accent)}
+  .oneline{text-align:center;font-size:1.15rem;font-weight:700;color:var(--gold);
+    background:#0b2540;border-radius:12px;padding:18px;margin:22px 0;border:1px solid var(--border)}
+  .disc{color:var(--muted);font-size:.82rem;margin-top:30px;padding:14px;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>🌍 Pentester Career Decision — 6-Country Comparison</h1>
+  <p>Profile: Sagar Jondhale — 3+ YOE Penetration Tester | Web / Mobile / API / PCI-DSS | CVE-2025-53545 |
+  10+ Hall of Fames (NASA, Nokia, Philips, BASF, UK MoD) | CRTA + APIsec | Current: ₹12 LPA take-home, Mumbai</p>
+  <span class="badge">Data as of late 2025 / early 2026 — verify visa thresholds on official sites before acting</span>
+</header>
+
+<!-- ================= PART 0 ================= -->
+<h2>PART 0 — Job Availability &amp; YOUR Realistic Hiring Chances</h2>
+<p class="sub">Salary tables mean nothing if nobody hires you. This is the gate everything else depends on.</p>
+
+<h3>📊 Pentest job availability per country</h3>
+<div class="tablebox"><table>
+<tr><th></th><th>🇨🇭 Switzerland</th><th>🇦🇪 Dubai</th><th>🇦🇺 Australia</th><th>🇸🇬 Singapore</th><th>🇳🇿 NZ</th></tr>
+<tr><td>Open pentest roles at any time</td><td>~15–30</td><td>~40–80</td><td class="good">~150–300 🥇</td><td>~80–150</td><td class="bad">~5–15</td></tr>
+<tr><td>Market trend</td><td>Stable, niche</td><td class="good">📈 Growing</td><td>Stable / flat</td><td class="good">📈 Growing</td><td class="bad">📉 Cool</td></tr>
+<tr><td>Main employers</td><td>Kudelski, SCRT, Compass, Oneconsult, banks</td><td>Emirates NBD, FAB, Help AG, DTS, PwC ME, ValueMentor</td><td>CyberCX, Sekuro, Tesserent, Gridware, Big4, bank red teams</td><td>DBS, OCBC, UOB, SC, Grab, Sea, APAC consultancies</td><td>Datacom, CyberCX, Kordia, Aura, ZX, Insomnia</td></tr>
+<tr><td>Demand driver</td><td>Banking secrecy + FINMA</td><td>UAE Central Bank + DESC mandates</td><td>APRA CPS 234 + Essential Eight</td><td>MAS Notice 655 / TRM</td><td>Govt + small private sector</td></tr>
+</table></div>
+
+<h3>🎯 YOUR realistic chance of landing a pentest job (3 YOE Indian, web/API/banking profile)</h3>
+<div class="tablebox"><table>
+<tr><th>Country</th><th>Competition</th><th>Hires from India/offshore?</th><th>YOUR chance TODAY</th><th>YOUR chance WITH OSCP</th></tr>
+<tr><td>🇦🇪 Dubai</td><td>Medium-high (many Indians apply)</td><td class="good">✅ Yes, routinely</td><td class="good">~60–75% in 3–6 months ✅</td><td class="good">~80–90% ✅✅</td></tr>
+<tr><td>🇳🇿 NZ</td><td>Medium (locals preferred)</td><td class="bad">❌ Rarely offshore — but spouse visa makes you legal on day one</td><td class="mid">~40–60% AFTER landing (3–6 mo search)</td><td class="mid">~70–80% after landing</td></tr>
+<tr><td>🇸🇬 Singapore</td><td>High (all APAC applies)</td><td class="mid">⚠️ Yes, but EP salary gate blocks junior offers</td><td class="mid">~25–40% (SGD 5.6k gate is the blocker, not skill)</td><td class="good">~50–70%</td></tr>
+<tr><td>🇦🇺 Australia</td><td>High (locals + PR holders)</td><td class="mid">⚠️ Sometimes, for standout profiles</td><td class="mid">~15–25%</td><td class="good">~40–60%</td></tr>
+<tr><td>🇨🇭 Switzerland</td><td>Low count but effectively EU-only</td><td class="bad">❌ Almost never at junior level</td><td class="bad">~0–2% ❌</td><td class="bad">~5% ❌ (only at 8+ YOE: ~20–30%)</td></tr>
+</table></div>
+
+<h3>⚖️ Chance-adjusted value (probability × payoff)</h3>
+<div class="tablebox"><table>
+<tr><th>Country</th><th>Chance of job (with OSCP)</th><th>Savings if hired</th><th>PR future</th><th>Verdict</th></tr>
+<tr><td>🇦🇪 Dubai</td><td class="good">~85% ✅</td><td class="money">₹90k–1.4L/mo</td><td class="bad">❌</td><td><b>Highest expected value now</b> — near-certain job, great money, no passport</td></tr>
+<tr><td>🇦🇺 Australia</td><td class="mid">~50% ⚠️</td><td class="money">₹28–66k/mo</td><td class="good">✅</td><td><b>Best long-term expected value</b> — coin-flip entry, lifetime payoff</td></tr>
+<tr><td>🇸🇬 Singapore</td><td class="mid">~60% ⚠️</td><td class="money">₹65k–1.15L/mo</td><td class="bad">❌</td><td>Good value IF you clear the salary gate</td></tr>
+<tr><td>🇳🇿 NZ</td><td class="mid">~70% (after landing)</td><td class="money">₹16–52k/mo</td><td class="mid">🐌 Slow</td><td>High chance, low reward</td></tr>
+<tr><td>🇨🇭 Swiss</td><td class="bad">~5% ❌</td><td class="money">₹2.3–3.2L/mo</td><td class="mid">🐌 10 yrs</td><td>Lottery ticket — revisit at 8+ YOE</td></tr>
+</table></div>
+
+<div class="note"><b>💬 In short:</b> Probability ranking TODAY: <b>Dubai ≫ NZ (after landing) &gt; Singapore &gt; Australia ≫ Switzerland</b>.
+With OSCP: Dubai stays #1, Australia jumps to #2, Singapore #3. Notice the tension — the easiest country to enter (Dubai) offers no future;
+the best future (Australia) is the hardest realistic entry. That tension IS your career decision.</div>
+
+<!-- ================= PART 1 ================= -->
+<h2>PART 1 — Salary vs Living Cost, Side by Side (couple, 1-bed, one income)</h2>
+<div class="tablebox"><table>
+<tr><th></th><th>🇮🇳 Mumbai</th><th>🇦🇪 Dubai</th><th>🇦🇺 Sydney</th><th>🇸🇬 Singapore</th><th>🇨🇭 Zurich</th><th>🇳🇿 Auckland</th></tr>
+<tr class="gold"><td>💰 Gross salary/yr (3 YOE)</td><td><b>₹12–13.5 LPA</b></td><td><b>AED 168–216k</b></td><td><b>AUD 90–110k</b></td><td><b>SGD 66–84k</b></td><td><b>CHF 100–120k*</b></td><td><b>NZD 75–90k</b></td></tr>
+<tr class="gold"><td>💰 Take-home/mo (after tax)</td><td><b>₹85–90k</b></td><td><b>AED 14–18k</b> (0% tax)</td><td><b>AUD 5.8–6.9k</b> (~24%)</td><td><b>SGD 5.5–7.0k</b> (~4%)</td><td><b>CHF 6.8–8.3k*</b> (~19%)</td><td><b>NZD 4.9–5.8k</b> (~22%)</td></tr>
+<tr class="gold"><td>💰 Take-home in ₹</td><td>₹85–90k</td><td class="money">₹3.2–4.1L</td><td class="money">₹3.2–3.8L</td><td class="money">₹3.5–4.5L</td><td class="money">₹6.3–7.7L</td><td class="money">₹2.5–3.0L</td></tr>
+<tr><td>Rent, 1-bed decent area</td><td>₹40–55k</td><td>AED 5,000–6,500</td><td>AUD 2,600–3,200</td><td>SGD 2,800–3,500</td><td>CHF 1,800–2,400</td><td>NZD 2,200–2,800</td></tr>
+<tr><td>Rent as % of take-home</td><td class="bad">~55% 😱</td><td class="good">~35%</td><td class="mid">~50%</td><td class="bad">~55% 😱</td><td class="good">~30% ✅</td><td class="mid">~45%</td></tr>
+<tr><td>Utilities</td><td>₹3–5k</td><td>AED 500–900</td><td>AUD 250–350</td><td>SGD 200–300</td><td>CHF 200–300</td><td>NZD 200–300</td></tr>
+<tr><td>Internet + 2 phones</td><td>₹1.5k</td><td>AED 450–550</td><td>AUD 140–180</td><td>SGD 80–100</td><td>CHF 100–150</td><td>NZD 150–200</td></tr>
+<tr><td>Groceries</td><td>₹10–15k</td><td>AED 1,400–1,800</td><td>AUD 900–1,200</td><td>SGD 600–800</td><td class="bad">CHF 700–1,000 😱</td><td>NZD 800–1,000</td></tr>
+<tr><td>Eating out (8–10 meals)</td><td>₹4–6k</td><td>AED 600–900</td><td>AUD 500–700</td><td class="good">SGD 400–600 (hawkers)</td><td class="bad">CHF 600–800 😱</td><td>NZD 500–700</td></tr>
+<tr><td>Transport (public)</td><td>₹1–2k</td><td>AED 400</td><td>AUD 200</td><td>SGD 130–160</td><td>CHF 150–200 (superb trains)</td><td>NZD 215</td></tr>
+<tr><td>Car option</td><td>₹10–15k</td><td>AED 1,500–2,000 (cheap petrol)</td><td>AUD 500–700</td><td class="bad">❌ SGD 2,500+ (COE ~100k)</td><td>CHF 500–700 (not needed)</td><td class="mid">NZD 450–650 (forced)</td></tr>
+<tr><td>Health insurance (couple)</td><td>₹1–2k</td><td>AED 400–800</td><td>AUD 180–250 (until PR)</td><td>SGD 150–300</td><td class="bad">CHF 700–900 — MANDATORY</td><td class="good">Covered publicly</td></tr>
+<tr><td>Fun / gym / misc</td><td>₹5–8k</td><td>AED 800–1,200</td><td>AUD 400–600</td><td>SGD 400–600</td><td>CHF 500–700</td><td>NZD 400–500</td></tr>
+<tr class="gold"><td>💸 Total monthly cost</td><td><b>₹65–95k</b></td><td><b>AED 10–14k</b></td><td><b>AUD 5,200–6,400</b></td><td><b>SGD 4,700–5,900</b></td><td><b>CHF 4,900–6,400</b></td><td><b>NZD 4,200–5,300</b></td></tr>
+<tr class="gold"><td>✅ LEFT/mo (income − cost)</td><td><b>₹15–30k</b></td><td><b>AED 4–6k</b></td><td><b>AUD 0.5–1.2k</b></td><td><b>SGD 1–1.8k</b></td><td><b>CHF 2.5–3.5k*</b></td><td><b>NZD 0.3–1k</b></td></tr>
+<tr class="gold"><td>✅ LEFT in ₹</td><td>₹15–30k</td><td class="good big">₹90k–1.4L 🥇</td><td class="mid">₹28–66k 🥉</td><td class="good">₹65k–1.15L 🥈</td><td class="money big">₹2.3–3.2L* 🤑</td><td class="bad">₹16–52k 😐</td></tr>
+</table></div>
+<p class="sub">* Swiss figures hypothetical — best numbers on the table, but the door is closed at 3 YOE (see Part 3).</p>
+<div class="note"><b>💬 In short:</b> Look at "Rent as % of take-home" — Mumbai and Singapore renters surrender half their salary; Switzerland and Dubai only a third.
+And the last row: <b>Auckland's NZD 80k leaves you with nearly the same as Mumbai's ₹12 LPA.</b> The country name on your salary slip changes less than you'd think — except in Dubai, Singapore, and Switzerland.</div>
+
+<!-- ================= PART 2 ================= -->
+<h2>PART 2 — Dual Income &amp; Everyday Prices</h2>
+
+<h3>👫 If your wife also works (the game-changer)</h3>
+<div class="tablebox"><table>
+<tr><th>Dual income</th><th>LEFT/mo (₹)</th></tr>
+<tr><td>🇨🇭 Switzerland*</td><td class="money big">₹4–5.5L 🤑</td></tr>
+<tr><td>🇦🇪 Dubai</td><td class="good big">₹1.8–2.8L 🥇</td></tr>
+<tr><td>🇦🇺 Sydney (she gets full work rights)</td><td class="good">₹1.5–2.5L 🥈</td></tr>
+<tr><td>🇸🇬 Singapore (she needs own EP — hard)</td><td class="mid">₹1.5–2.5L (if EP)</td></tr>
+<tr><td>🇳🇿 Auckland</td><td class="mid">₹1.2–2L</td></tr>
+</table></div>
+
+<h3>🛒 Everyday prices (reality check)</h3>
+<div class="tablebox"><table>
+<tr><th>Item</th><th>Mumbai</th><th>Dubai</th><th>Sydney</th><th>Singapore</th><th>Zurich</th><th>Auckland</th></tr>
+<tr><td>Cheap meal</td><td>₹150–250</td><td>₹250–350</td><td>₹900–1,000</td><td class="good">₹320 (hawker)</td><td class="bad">₹2,300+ 😱</td><td>₹800–900</td></tr>
+<tr><td>Dinner for 2</td><td>₹1,500</td><td>₹4,600</td><td>₹6,000</td><td>₹5,750</td><td class="bad">₹10–11k 😱</td><td>₹5,700</td></tr>
+<tr><td>Cappuccino</td><td>₹250</td><td>₹410</td><td>₹300</td><td>₹385</td><td>₹530</td><td>₹285</td></tr>
+<tr><td>Petrol/litre</td><td>₹105</td><td class="good">₹70</td><td>₹105</td><td class="bad">₹190</td><td>₹170</td><td>₹140</td></tr>
+<tr><td>Gym/month</td><td>₹2,500</td><td>₹5,750</td><td>₹4,400</td><td>₹6,400</td><td class="bad">₹8–9k</td><td>₹3,650</td></tr>
+<tr><td>Flight home to Mumbai</td><td>—</td><td class="good">₹18–25k (3h) ✅</td><td class="bad">₹65–90k (15h) 😢</td><td class="good">₹25–35k (5.5h)</td><td>₹45–60k (9h)</td><td class="bad">₹70–95k (16h) 😢</td></tr>
+</table></div>
+<div class="note"><b>💬 In short:</b> Two salaries transform the math everywhere — Dubai leads the reachable options. Switzerland's ₹4–5.5L dual-income leftover
+is why it stays on the long-term map. And the flight row matters: from Dubai, going home is a weekend decision; from Sydney/Auckland it's a ₹1.5L couple expense you think about three times.</div>
+
+<!-- ================= PART 3 ================= -->
+<h2>PART 3 — Deep Dive: All Five Countries</h2>
+
+<div class="card">
+<h4><span class="flag">🇨🇭</span> Switzerland — the dream behind a locked door</h4>
+<ul>
+<li><b>Visa:</b> ~8,500 non-EU permits/year for the ENTIRE country; employer must prove no Swiss/EU candidate exists among 450M people. <span class="bad">Functionally closed at 3 YOE.</span></li>
+<li><b>Market:</b> Small but elite — Kudelski, SCRT, Compass, Oneconsult, Modzero, UBS. Research/CVEs genuinely respected.</li>
+<li><b>Salary:</b> CHF 100–120k → 130–150k → 150–190k senior. Tax only ~19% + mandatory insurance CHF 400/person/mo.</li>
+<li><b>PR:</b> C permit after <b>10 years</b> — longest on the list.</li>
+<li class="bad">❌ Quota wall · German/French for client work · world's highest daily costs</li>
+</ul>
+<div class="note"><b>💬 In short:</b> Best numbers in this document, behind a locked door. Target at 8+ YOE with OSCP/OSEP + CVEs — then it's the best pentest destination on earth.</div>
+</div>
+
+<div class="card">
+<h4><span class="flag">🇦🇪</span> Dubai — the money sprint</h4>
+<ul>
+<li><b>Visa:</b> Easiest on earth — employer sponsor, 2–4 weeks, no salary gate, no quota. Wife works freely on dependent visa.</li>
+<li><b>Market:</b> UAE Central Bank + DESC mandates = structural VAPT demand. Your banking/PCI/API CV = exact fit. <span class="good">~60–75% hiring chance TODAY — your highest anywhere.</span></li>
+<li><b>Salary:</b> AED 14–18k → 20–28k (5 YOE) → 30–45k senior. <span class="money">All tax-free.</span></li>
+<li><b>5-yr wealth:</b> ₹80L–1.15Cr single / <span class="money">₹1.4–2Cr dual</span> — highest realistic figure for you.</li>
+<li class="bad">❌ Zero residency ever (Golden Visa needs AED 30k+/mo) · employer power absolute · compliance-heavy work (plateau risk) · 45°C summers</li>
+</ul>
+<div class="note"><b>💬 In short:</b> Get rich for 5 years; don't try to get old there.</div>
+</div>
+
+<div class="card">
+<h4><span class="flag">🇦🇺</span> Australia — the career + passport balance</h4>
+<ul>
+<li><b>Visa:</b> 482 sponsorship (pentester = listed occupation 262112, ~AUD 76.5k threshold). OSCP + your CVE makes you sponsorable → PR ~2 yrs → citizenship ~5 yrs.</li>
+<li><b>Market:</b> Biggest reachable market (150–300 roles). CyberCX, Sekuro, Tesserent, Big4, bank red teams; APRA CPS 234 = structural demand. ~40% (Canberra govt) = citizens only.</li>
+<li><b>Hiring chance:</b> ~15–25% today → <span class="good">~50% with OSCP</span> — your 2nd best with the cert.</li>
+<li><b>Salary:</b> AUD 90–110k → 120–145k → 150–190k senior.</li>
+<li><b>5-yr wealth:</b> ₹60–82L single + <span class="good">PR in hand</span> / ₹1–1.4Cr dual + PR.</li>
+<li class="bad">❌ Hardest realistic entry · 2 lean early years · 15 hrs from home · no Medicare until PR · sponsor-tied until PR</li>
+</ul>
+<div class="note"><b>💬 In short:</b> Pay 2 lean years, receive a lifetime.</div>
+</div>
+
+<div class="card">
+<h4><span class="flag">🇸🇬</span> Singapore — the perfect CV fit with a PR trap</h4>
+<ul>
+<li><b>Visa:</b> EP gate = <b>SGD 5,600/mo minimum (2025 rule)</b> — many 3-YOE offers fall below it; negotiate ≥ SGD 6–6.5k or MAS auto-rejects.</li>
+<li><b>Market:</b> Best fit for your exact skills (MAS-mandated pentest demand). DBS/SC/OCBC red teams, Grab/Sea, APAC consultancies. Near-zero tax. ~25–40% today, ~60% with OSCP.</li>
+<li><b>Salary:</b> SGD 66–84k → 100–130k → 140–180k.</li>
+<li><b>5-yr wealth:</b> ₹78L–1.1Cr single.</li>
+<li class="bad">❌ PR effectively closed to Indians (informal quota, 10–15 yr waits) · rent ~55% of take-home · wife needs own EP · kids = SGD 30–45k/yr schools</li>
+</ul>
+<div class="note"><b>💬 In short:</b> A brilliant 5-year chapter, never a home.</div>
+</div>
+
+<div class="card">
+<h4><span class="flag">🇳🇿</span> New Zealand — your current plan</h4>
+<ul>
+<li><b>Market:</b> Tiniest here (5–15 openings). Cool market, restructures. ~40–60% chance AFTER landing on spouse visa; ~0% offshore.</li>
+<li><b>Savings:</b> Worst of the five (<span class="bad">₹16–52k/mo</span>) + wife's tuition burn NZD 25–40k/yr.</li>
+<li><b>PR:</b> Pentesting not on Green List fast-track → slowest path here. Ceiling NZD 130–150k — lowest here.</li>
+<li class="good">✅ Wins only if wife's admission is already locked → treat as 2–3 yr springboard to Australia, OSCP before landing.</li>
+</ul>
+<div class="note"><b>💬 In short:</b> Beautiful, safe, weakest career math on the list.</div>
+</div>
+
+<!-- ================= PART 4 ================= -->
+<h2>PART 4 — Master Decision Table</h2>
+<div class="tablebox"><table>
+<tr><th></th><th>🇨🇭 Swiss</th><th>🇦🇪 Dubai</th><th>🇦🇺 Australia</th><th>🇸🇬 Singapore</th><th>🇳🇿 NZ</th></tr>
+<tr><td>Pentest openings (any time)</td><td>~15–30</td><td>~40–80</td><td class="good">~150–300 🥇</td><td>~80–150</td><td class="bad">~5–15 😐</td></tr>
+<tr><td>YOUR chance today</td><td class="bad">~0–2% ❌</td><td class="good">~60–75% 🥇</td><td class="mid">~15–25%</td><td class="mid">~25–40%</td><td class="mid">~40–60% (after landing)</td></tr>
+<tr><td>YOUR chance with OSCP</td><td class="bad">~5% ❌</td><td class="good">~85% 🥇</td><td class="good">~50% 🥈</td><td class="good">~60% 🥉</td><td class="mid">~70–80% (after landing)</td></tr>
+<tr><td>Gross salary (3 YOE)</td><td>CHF 100–120k*</td><td>AED 168–216k</td><td>AUD 90–110k</td><td>SGD 66–84k</td><td>NZD 75–90k</td></tr>
+<tr><td>Take-home ₹/mo</td><td class="money">₹6.3–7.7L*</td><td class="money">₹3.2–4.1L</td><td class="money">₹3.2–3.8L</td><td class="money">₹3.5–4.5L</td><td>₹2.5–3.0L</td></tr>
+<tr><td>Savings/mo (1 income)</td><td class="money">₹2.3–3.2L* 🤑</td><td class="good">₹90k–1.4L 🥇</td><td class="mid">₹28–66k</td><td class="good">₹65k–1.15L 🥈</td><td class="bad">₹16–52k 😐</td></tr>
+<tr><td>Savings/mo (2 incomes)</td><td class="money">₹4–5.5L* 🤑</td><td class="good">₹1.8–2.8L 🥇</td><td class="good">₹1.5–2.5L 🥈</td><td class="mid">₹1.5–2.5L (hard)</td><td class="mid">₹1.2–2L</td></tr>
+<tr><td>5-yr wealth (2 incomes)</td><td class="money">₹2.5–3.5Cr*</td><td class="good">₹1.4–2Cr</td><td>₹1–1.4Cr</td><td>₹1.2–1.6Cr</td><td class="bad">₹40–70L</td></tr>
+<tr><td>Real PR path</td><td class="mid">🐌 10 yrs</td><td class="bad">❌ Never</td><td class="good">✅ 2–4 yrs ✅</td><td class="bad">❌ Closed (Indians)</td><td class="mid">🐌 Slow</td></tr>
+<tr><td>Career ceiling (8 yrs)</td><td class="good">CHF 150–190k 🥇</td><td>AED 30–45k</td><td>AUD 150–190k</td><td>SGD 140–180k</td><td class="bad">NZD 130–150k</td></tr>
+<tr><td>Technical scene</td><td>★★★★★</td><td>★★★</td><td>★★★★</td><td>★★★★★</td><td>★★</td></tr>
+<tr><td>Wife can work</td><td class="mid">⚠️ Own permit</td><td class="good">✅</td><td class="good">✅ Full rights</td><td class="mid">⚠️ Own EP</td><td class="good">✅</td></tr>
+<tr><td>Distance from family</td><td class="mid">⚠️ 9 hrs</td><td class="good">✅ 3 hrs</td><td class="bad">❌ 15 hrs</td><td class="good">✅ 5.5 hrs</td><td class="bad">❌ 16 hrs</td></tr>
+<tr><td>If you lose your job</td><td class="bad">❌ Exit clock</td><td class="bad">❌ 30–90 days</td><td class="mid">⚠️ Clock until PR</td><td class="mid">⚠️ 90 days</td><td class="mid">⚠️ Visa-dependent</td></tr>
+<tr><td>Kids' schooling later</td><td class="good">Free ✅</td><td>₹2.3–5L/yr</td><td class="good">Free after PR</td><td class="bad">₹27–40L/yr 😱</td><td class="good">Free after PR</td></tr>
+<tr><td>Language barrier</td><td class="bad">❌ German/French</td><td class="good">✅ English</td><td class="good">✅ English</td><td class="good">✅ English</td><td class="good">✅ English</td></tr>
+<tr><td>Work-life balance</td><td>★★★★★</td><td>★★★</td><td>★★★★★</td><td>★★★★</td><td>★★★★</td></tr>
+</table></div>
+<div class="note"><b>💬 In short:</b> Read the first three rows together — that's the whole game. <b>Dubai has the best hiring odds AND best reachable savings, but ❌ in the PR row.
+Australia has the biggest market and the only clean PR, but you're a coin-flip to enter. NZ = easiest landing, weakest everything. Switzerland tops every money row but ❌ in the entry row.</b>
+No country wins all rows — that's why the strategy is sequencing, not picking.</div>
+
+<!-- ================= CONCLUSION ================= -->
+<div class="conclusion">
+<h2>🏁 CONCLUSION — Your 2 Countries + Switzerland's Place</h2>
+
+<div class="pick">
+  <div class="pickcard first">
+    <h4>🥇 #1 — 🇦🇺 AUSTRALIA <span style="color:var(--muted);font-size:.85rem">(the life answer)</span></h4>
+    <p>Your entry chance is only ~15–25% today — but that's exactly what <b>OSCP + 12 more months of experience fixes</b>, taking you to ~50%.
+    The only country where a successful entry gives you <i>everything</i>: biggest reachable market (150–300 roles), PR in 2–4 years, wife's full work rights,
+    citizenship unlocking even the cleared sector, AUD 150–190k ceiling.</p>
+    <p style="margin-top:8px"><b>The only flaw is "hard to enter" — and hard is fixable with 12 months of effort. "Closed" (Swiss quota, SG PR) is not. This is your 10-year home.</b></p>
+  </div>
+  <div class="pickcard">
+    <h4>🥈 #2 — 🇦🇪 DUBAI / UAE <span style="color:var(--muted);font-size:.85rem">(the money answer)</span></h4>
+    <p>Your <b>highest-probability offer on earth (~60–75% today, ~85% with OSCP)</b>. Zero tax, structural demand for your exact banking/PCI profile,
+    wife works freely, ₹1.4–2Cr dual-income in 5 years, 3 hours from home.</p>
+    <p style="margin-top:8px"><b>Also the perfect risk hedge: if Australia doesn't land, Dubai guarantees you don't waste years waiting. Sprint there, then jump.</b></p>
+  </div>
+</div>
+
+<div class="card" style="border-color:var(--gold)">
+  <h4>🎯 Switzerland = Level-8 Unlock (~5% now → ~25% at 8+ YOE)</h4>
+  <p style="font-size:.92rem">Today's ~0–2% chance isn't a skill verdict — it's quota law. At senior level with OSCP/OSEP + your CVE track record,
+  you become the rare profile a Swiss firm can justify over 450M EU citizens. <b>Park it, don't chase it yet.</b></p>
+</div>
+
+<h3>🗺️ The 3-Stage Play</h3>
+<div class="stage"><b>Stage 1 (now → 12 months, India):</b> OSCP + one cloud cert + keep bug bounty alive. This single step roughly <b>doubles your hiring chance in every country simultaneously</b>. Also push for a ₹16–20 LPA hop — it raises your negotiating band everywhere.</div>
+<div class="stage"><b>Stage 2 (years 1–5):</b> Apply to Australia 482 sponsors (CyberCX, Sekuro, Tesserent, Big4) AND Dubai in parallel. <b>Decision rule:</b> AU sponsor ≥ AUD 100k → take it, done. No AU offer after ~6 months of serious trying → take Dubai ≥ AED 17k, sprint 4–5 years, re-attack Australia as a senior.</div>
+<div class="stage"><b>Stage 3 (years 7–8+):</b> With AU PR/passport (or ₹1.5Cr+ from Dubai) + senior red-team depth → <b>knock on Switzerland's door</b> (Kudelski, SCRT, Compass, Oneconsult). Chance goes from ~5% to ~25% — and the payoff (₹4–5.5L/mo dual-income savings) is the best in this document.</div>
+
+<div class="oneline">💡 One-line version: Dubai buys the skills, Australia gives the home, Switzerland crowns the career — in that order.</div>
+
+<p class="disc"><b>Honesty note:</b> These are realistic market estimates as of late 2025/early 2026 — not official statistics (nobody publishes per-country pentest hiring odds).
+Visa thresholds (SG EP floor SGD 5.6k, AU 482 ~AUD 76.5k, Swiss quotas) are indexed and change yearly. Verify on official sites: SEM.ch · immi.homeaffairs.gov.au · mom.gov.sg · immigration.govt.nz.
+Before deciding, message 3–4 Indian pentesters actually working in Sydney, Dubai, and Singapore on LinkedIn and ask: "How did you get in?" and "Would they hire a 3-YOE from India today?"
+One real insider conversation beats any analysis — including this one.<br><br>
+Your CVE + Hall of Fames already put you ahead of most 3-YOE testers globally. This roadmap just turns that edge into doors, in the right order. 🇮🇳→🌍</p>
+</div>
+
+</div>
+</body>
+</html>
