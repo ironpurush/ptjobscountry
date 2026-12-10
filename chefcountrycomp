@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commis Chef 1 Career Decision — Country Comparison (3 YOE India + 1 YR USA J-1)</title>
+<style>
+  :root{
+    --bg:#0f172a; --card:#1e293b; --card2:#16202f; --border:#334155;
+    --text:#e2e8f0; --muted:#94a3b8; --accent:#fb923c; --gold:#fbbf24;
+    --green:#4ade80; --red:#f87171; --orange:#fb923c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.6;padding:24px;font-size:15px}
+  .wrap{max-width:1400px;margin:0 auto}
+  header{text-align:center;padding:36px 20px;background:linear-gradient(135deg,#7c2d12,#0f172a);
+    border-radius:16px;margin-bottom:28px;border:1px solid var(--border)}
+  header h1{font-size:1.9rem;color:#fff;margin-bottom:8px}
+  header p{color:var(--muted);max-width:900px;margin:0 auto}
+  header .badge{display:inline-block;background:var(--accent);color:#0f172a;font-weight:700;
+    padding:4px 14px;border-radius:20px;margin-top:14px;font-size:.85rem}
+  h2{font-size:1.45rem;color:var(--accent);margin:40px 0 6px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+  h3{font-size:1.1rem;color:var(--gold);margin:26px 0 8px}
+  .sub{color:var(--muted);margin-bottom:16px;font-size:.9rem}
+  .tablebox{overflow-x:auto;border-radius:12px;border:1px solid var(--border);margin:14px 0;background:var(--card)}
+  table{border-collapse:collapse;width:100%;min-width:1000px}
+  th,td{padding:10px 12px;border:1px solid var(--border);text-align:left;vertical-align:top;font-size:.87rem}
+  th{background:#431407;color:#fff;position:sticky;top:0;white-space:nowrap}
+  tr:nth-child(even){background:var(--card2)}
+  tr:hover{background:#24344d}
+  td:first-child{font-weight:600;color:var(--accent);white-space:nowrap}
+  .gold td:first-child{color:var(--gold)}
+  .note{background:#12331f;border-left:4px solid var(--green);padding:12px 16px;border-radius:8px;
+    margin:14px 0;color:#bbf7d0;font-size:.9rem}
+  .note b{color:#fff}
+  .warn{background:#3a1d1d;border-left:4px solid var(--red);padding:12px 16px;border-radius:8px;
+    margin:14px 0;color:#fecaca;font-size:.9rem}
+  .warn b{color:#fff}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:14px 0}
+  .card h4{margin-bottom:8px;font-size:1.05rem}
+  .card ul{margin:8px 0 8px 20px}
+  .card li{margin:4px 0;font-size:.9rem}
+  .flag{font-size:1.2rem}
+  .good{color:var(--green);font-weight:700}
+  .bad{color:#f87171;font-weight:700}
+  .mid{color:var(--orange);font-weight:700}
+  .money{color:var(--gold);font-weight:700}
+  .big{font-size:1.05rem;font-weight:700}
+  .conclusion{background:linear-gradient(135deg,#12331f,#0f172a);border:2px solid var(--green);
+    border-radius:16px;padding:26px;margin-top:44px}
+  .conclusion h2{border:none;color:var(--green);margin-top:0}
+  .pick{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}
+  @media(max-width:900px){.pick{grid-template-columns:1fr}}
+  .pickcard{background:var(--card);border-radius:12px;padding:20px;border:1px solid var(--border)}
+  .pickcard.first{border:2px solid var(--gold)}
+  .pickcard h4{font-size:1.2rem;margin-bottom:8px}
+  .pickcard p{font-size:.92rem}
+  .stage{background:var(--card);border-left:4px solid var(--accent);padding:14px 18px;border-radius:8px;margin:12px 0}
+  .stage b{color:var(--accent)}
+  .oneline{text-align:center;font-size:1.15rem;font-weight:700;color:var(--gold);
+    background:#431407;border-radius:12px;padding:18px;margin:22px 0;border:1px solid var(--border)}
+  .disc{color:var(--muted);font-size:.82rem;margin-top:30px;padding:14px;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>👨‍🍳 Commis Chef 1 Career Decision — 6-Country Comparison</h1>
+  <p>Profile: Commis Chef 1 — 3+ YOE India (hotel kitchens) + 1 year USA trainee on J-1 visa |
+  Current: ~₹4–7 LPA (~₹35–55k/mo), Mumbai | Married — direct-hire route comparison (spouse route covered in a separate report)</p>
+  <span class="badge">Data as of late 2025 / early 2026 — verify visa thresholds on official sites before acting</span>
+</header>
+
+<!-- ================= PART 0 ================= -->
+<h2>PART 0 — Job Availability &amp; YOUR Realistic Hiring Chances</h2>
+<p class="sub">Salary tables mean nothing if nobody hires you. This is the gate everything else depends on.</p>
+
+<h3>📊 Chef job availability per country (commis / CDP level)</h3>
+<div class="tablebox"><table>
+<tr><th></th><th>🇨🇭 Switzerland</th><th>🇦🇪 Dubai</th><th>🇦🇺 Australia</th><th>🇸🇬 Singapore</th><th>🇳🇿 NZ</th></tr>
+<tr><td>Open commis/CDP roles at any time</td><td>~30–60 (EU-first)</td><td class="good">~300–600 🥇</td><td class="good">~400–800 🥇</td><td>~100–250</td><td class="bad">~50–100</td></tr>
+<tr><td>Market trend</td><td>Stable, EU-supplied</td><td class="good">📈 Growing (tourism boom)</td><td class="good">📈 Chronic shortage</td><td>Stable</td><td class="mid">Short-staffed but tiny</td></tr>
+<tr><td>Main employers</td><td>Hotel groups, alpine resorts (EU staff only)</td><td>Jumeirah, Marriott, Atlantis, Emaar, Accor</td><td>Hotels, restaurant groups, regional resorts</td><td>Hotels, restaurants, casino resorts</td><td>Hotels, Queenstown/Auckland tourism</td></tr>
+<tr><td>Demand driver</td><td>High-end hospitality</td><td>Tax-free tourism hub, expo legacy</td><td>National chef shortage (CSOL)</td><td>F&amp;B density + S Pass quota</td><td>Tourism recovery, Green List</td></tr>
+<tr><td>Hires chefs from India/offshore?</td><td class="bad">❌ Almost never (EU quota)</td><td class="good">✅ Routinely — recruits in India directly</td><td class="mid">⚠️ Rarely offshore — 482 salary gate blocks commis pay</td><td class="mid">⚠️ Sometimes — S Pass quota + salary floor</td><td class="bad">❌ Rarely offshore — wants you legal first</td></tr>
+</table></div>
+
+<h3>🎯 YOUR realistic chance of landing a chef job FROM INDIA (3 YOE + 1 yr USA J-1)</h3>
+<div class="tablebox"><table>
+<tr><th>Country</th><th>Competition</th><th>Visa route for a commis chef</th><th>YOUR chance TODAY</th><th>YOUR chance with CDP title + strong J-1 references</th></tr>
+<tr><td>🇦🇪 Dubai</td><td>Medium-high (many Indians apply)</td><td>Employer visa, 2–4 weeks, no salary gate</td><td class="good">~60–75% in 2–4 months ✅</td><td class="good">~85–90% ✅✅</td></tr>
+<tr><td>🇸🇬 Singapore</td><td>Medium-high (regional competition)</td><td>S Pass (quota + SGD 3,150 min salary)</td><td class="mid">~25–40%</td><td class="good">~45–60%</td></tr>
+<tr><td>🇦🇺 Australia</td><td>High (global applicants)</td><td>482 sponsorship — salary gate ~AUD 76.5k sits ABOVE commis pay</td><td class="bad">~5–10% ❌</td><td class="mid">~15–25% (only via regional DAMA concessions)</td></tr>
+<tr><td>🇳🇿 NZ</td><td>Medium (small market)</td><td>AEWV — employers want you legal/onsite first</td><td class="bad">~3–5% ❌</td><td class="bad">~5–10% (after landing on spouse visa: 65–80%)</td></tr>
+<tr><td>🇬🇧 UK</td><td>High</td><td>Skilled Worker — salary gate ~£38.7k kills commis offers</td><td class="bad">~3–8% ❌</td><td class="bad">~10–15%</td></tr>
+<tr><td>🇨🇭 Switzerland</td><td>Low count but effectively EU-only</td><td>Non-EU quota (~8,500/yr nationally) — chefs from EU fill supply</td><td class="bad">~0–2% ❌</td><td class="bad">~2–5% ❌ (only senior/exec level years later)</td></tr>
+</table></div>
+
+<h3>⚖️ Chance-adjusted value (probability × payoff — direct-hire route)</h3>
+<div class="tablebox"><table>
+<tr><th>Country</th><th>Chance of job (with CDP title)</th><th>Savings if hired</th><th>PR future</th><th>Verdict</th></tr>
+<tr><td>🇦🇪 Dubai</td><td class="good">~85% ✅</td><td class="money">₹35–70k/mo 🥇</td><td class="bad">❌</td><td><b>Highest expected value now</b> — near-certain job, free housing, no passport</td></tr>
+<tr><td>🇸🇬 Singapore</td><td class="mid">~45–60% ⚠️</td><td class="mid">₹30–60k/mo</td><td class="bad">❌</td><td>Good value IF you clear the S Pass salary floor</td></tr>
+<tr><td>🇦🇺 Australia</td><td class="bad">~15–25% ❌</td><td class="mid">₹0–25k/mo</td><td class="good">✅</td><td>Best long-term value — but the 482 salary gate blocks commis chefs; only opens at CDP/sous level or via spouse route</td></tr>
+<tr><td>🇳🇿 NZ</td><td class="bad">~5–10% ❌</td><td class="mid">₹0–15k/mo</td><td class="mid">🐌 Slow</td><td>Low chance offshore, low reward</td></tr>
+<tr><td>🇨🇭 Swiss</td><td class="bad">~2–5% ❌</td><td class="money">₹1.5–2L/mo*</td><td class="mid">🐌 10 yrs</td><td>Lottery ticket — revisit at exec-chef level (8+ YOE)</td></tr>
+</table></div>
+<p class="sub">* Swiss hypothetical — non-EU commis chefs are effectively never sponsored.</p>
+
+<div class="note"><b>💬 In short:</b> Probability ranking TODAY: <b>Dubai ≫ Singapore > Australia ≈ UK ≈ NZ ≫ Switzerland</b>. Notice the chef's version of the tension — the easiest country to enter (Dubai) offers no future; the best future (Australia) is effectively CLOSED to commis chefs because the 482 salary gate sits above commis pay. For a chef, entry into AU/NZ happens through the SPOUSE door (see the spouse-route report), not the employer door.</div>
+
+<!-- ================= PART 1 ================= -->
+<h2>PART 1 — Salary vs Living Cost, Side by Side (couple, 1 income, chef salary)</h2>
+<div class="tablebox"><table>
+<tr><th></th><th>🇮🇳 Mumbai</th><th>🇦🇪 Dubai</th><th>🇦🇺 Sydney</th><th>🇸🇬 Singapore</th><th>🇨🇭 Zurich</th><th>🇳🇿 Auckland</th></tr>
+<tr class="gold"><td>💰 Gross salary/yr (Commis 1)</td><td><b>₹4–7 LPA</b></td><td><b>AED 36–54k</b></td><td><b>AUD 55–68k</b></td><td><b>SGD 28–40k</b></td><td><b>CHF 45–60k*</b></td><td><b>NZD 50–62k</b></td></tr>
+<tr class="gold"><td>💰 Take-home/mo (after tax)</td><td><b>₹35–55k</b></td><td><b>AED 3–4.5k</b> (0% tax)</td><td><b>AUD 4.2–5.0k</b> (~17%)</td><td><b>SGD 2.4–3.4k</b> (~3%)</td><td><b>CHF 3.2–4.1k*</b> (~18%)</td><td><b>NZD 3.5–4.2k</b> (~19%)</td></tr>
+<tr class="gold"><td>💰 Take-home in ₹</td><td>₹35–55k</td><td class="money">₹70k–1.05L</td><td class="money">₹2.3–2.8L</td><td class="money">₹1.5–2.1L</td><td class="money">₹2.9–3.8L*</td><td class="money">₹1.9–2.2L</td></tr>
+<tr><td>Rent, 1-bed / shared for couple</td><td>₹20–35k</td><td class="good">FREE in most hotel jobs ✅</td><td>AUD 2,200–2,800</td><td class="bad">SGD 2,400–3,200 😱</td><td class="bad">CHF 1,600–2,200</td><td>NZD 2,000–2,600</td></tr>
+<tr><td>Rent as % of take-home</td><td class="bad">~55–65% 😱</td><td class="good">0–25% ✅ (hotel housing)</td><td class="mid">~52%</td><td class="bad">~95–100% 😱😱</td><td class="mid">~52%</td><td class="bad">~58%</td></tr>
+<tr><td>Utilities</td><td>₹3–5k</td><td class="good">Often included / AED 300–600</td><td>AUD 250–350</td><td>SGD 200–300</td><td>CHF 200–300</td><td>NZD 200–300</td></tr>
+<tr><td>Internet + 2 phones</td><td>₹1.5k</td><td>AED 400–500</td><td>AUD 140–180</td><td>SGD 80–100</td><td>CHF 100–150</td><td>NZD 150–200</td></tr>
+<tr><td>Groceries / food</td><td>₹8–12k</td><td class="good">Duty meals free + AED 500–800 ✅</td><td>AUD 800–1,100</td><td class="good">SGD 500–700 (hawkers)</td><td class="bad">CHF 600–900 😱</td><td>NZD 700–900</td></tr>
+<tr><td>Transport</td><td>₹1–2k</td><td class="good">Hotel shuttle / AED 200–400</td><td>AUD 180–220</td><td>SGD 120–150</td><td>CHF 140–190</td><td class="mid">NZD 200–400 (car often needed)</td></tr>
+<tr><td>Health insurance (couple)</td><td>₹1–2k</td><td class="good">Employer-provided ✅</td><td>AUD 160–220 (until PR)</td><td>SGD 150–250</td><td class="bad">CHF 650–850 — MANDATORY</td><td class="good">Mostly public</td></tr>
+<tr><td>Fun / misc</td><td>₹3–6k</td><td>AED 400–700</td><td>AUD 350–500</td><td>SGD 300–450</td><td>CHF 400–600</td><td>NZD 300–450</td></tr>
+<tr class="gold"><td>💸 Total monthly cost</td><td><b>₹37–63k</b></td><td class="good"><b>AED 0.9–2.5k</b> ✅</td><td><b>AUD 4.1–5.4k</b></td><td class="bad"><b>SGD 3.7–5.2k 😱</b></td><td><b>CHF 3.7–5.0k</b></td><td><b>NZD 3.6–4.9k</b></td></tr>
+<tr class="gold"><td>✅ LEFT/mo (income − cost)</td><td class="bad"><b>−₹5k to +₹18k 😐</b></td><td class="good"><b>AED 1.8–3.2k</b> ✅</td><td><b>AUD 0–0.6k</b></td><td class="bad"><b>−SGD 1.3k to +0.3k 😱</b></td><td><b>−CHF 0.5k to +0.9k</b></td><td class="bad"><b>−NZD 0.7k to +0.3k 😐</b></td></tr>
+<tr class="gold"><td>✅ LEFT in ₹</td><td>−₹5k to +₹18k</td><td class="good big">₹35–70k 🥇</td><td class="mid">₹0–30k</td><td class="bad">−₹80k to +₹20k 😱</td><td class="mid">−₹45k to +₹80k*</td><td class="bad">−₹35k to +₹15k 😐</td></tr>
+</table></div>
+<p class="sub">* Swiss figures hypothetical — door closed at commis level (see Part 3). Dubai's "hotel housing + duty meals + transport included" package is why its LEFT row beats every Western country despite the lowest salary on the table.</p>
+<div class="note"><b>💬 In short:</b> Look at "Rent as % of take-home" — for a commis chef, Western rents (Singapore ~95–100%, Auckland ~58%, Sydney ~52%) EAT the whole salary, while Dubai's hotel housing makes rent vanish. The brutal chef math: <b>a Commis 1 in Sydney/Auckland/Singapore saves roughly the same as in Mumbai — sometimes LESS. Only Dubai (free housing) and Switzerland (high pay, closed door) break that pattern.</b></div>
+
+<!-- ================= PART 2 ================= -->
+<h2>PART 2 — Dual Income &amp; Everyday Prices</h2>
+
+<h3>👫 If your wife also works (the game-changer)</h3>
+<div class="tablebox"><table>
+<tr><th>Dual income (both working full-time)</th><th>LEFT/mo (₹)</th></tr>
+<tr><td>🇦🇪 Dubai (she works too — hotel/retail/admin)</td><td class="good big">₹1.0–1.8L 🥇</td></tr>
+<tr><td>🇦🇺 Sydney (she works — any job)</td><td class="good">₹90k–1.5L 🥈</td></tr>
+<tr><td>🇨🇭 Zurich* (she works)</td><td class="money">₹1.3–2.2L* 🤑</td></tr>
+<tr><td>🇳🇿 Auckland (she works)</td><td class="mid">₹70k–1.2L</td></tr>
+<tr><td>🇸🇬 Singapore (she needs own work pass — hard)</td><td class="mid">₹50k–1.1L (if pass)</td></tr>
+</table></div>
+
+<h3>🛒 Everyday prices (reality check)</h3>
+<div class="tablebox"><table>
+<tr><th>Item</th><th>Mumbai</th><th>Dubai</th><th>Sydney</th><th>Singapore</th><th>Zurich</th><th>Auckland</th></tr>
+<tr><td>Cheap meal</td><td>₹100–250</td><td>₹250–400</td><td>₹900–1,100</td><td class="good">₹320 (hawker)</td><td class="bad">₹2,300+ 😱</td><td>₹800–1,000</td></tr>
+<tr><td>Dinner for 2</td><td>₹1,200</td><td>₹4,000</td><td>₹6,000</td><td>₹5,500</td><td class="bad">₹10–12k 😱</td><td>₹5,500</td></tr>
+<tr><td>Cappuccino</td><td>₹250</td><td>₹410</td><td>₹300</td><td>₹385</td><td>₹530</td><td>₹285</td></tr>
+<tr><td>Petrol/litre</td><td>₹105</td><td class="good">₹70</td><td>₹105</td><td class="bad">₹190</td><td>₹170</td><td>₹140</td></tr>
+<tr><td>Gym/month</td><td>₹2,000</td><td>₹5,000 (hotel gym often free)</td><td>₹4,400</td><td>₹6,400</td><td class="bad">₹8–9k</td><td>₹3,650</td></tr>
+<tr><td>Flight home to Mumbai</td><td>—</td><td class="good">₹18–25k (3h) ✅</td><td class="bad">₹65–90k (15h) 😢</td><td class="good">₹25–35k (5.5h)</td><td>₹45–60k (9h)</td><td class="bad">₹70–95k (16h) 😢</td></tr>
+</table></div>
+<div class="note"><b>💬 In short:</b> Two incomes transform the math everywhere — but for a chef couple, <b>Dubai still wins the reachable options</b> because the hotel housing subsidy applies to the biggest cost line. The flight row matters double on a commis salary: from Dubai, going home is a weekend decision; from Sydney/Auckland it's 1–2 months of TOTAL savings.</div>
+
+<!-- ================= PART 3 ================= -->
+<h2>PART 3 — Deep Dive: All Five Countries (Chef Edition)</h2>
+
+<div class="card">
+<h4><span class="flag">🇨🇭</span> Switzerland — the dream behind a locked door</h4>
+<ul>
+<li><b>Visa:</b> ~8,500 non-EU permits/year for the ENTIRE country; employer must prove no Swiss/EU candidate exists among 450M people. Europe supplies plenty of chefs — <span class="bad">functionally closed to non-EU commis chefs.</span></li>
+<li><b>Market:</b> Small but elite — luxury hotels, alpine resorts, fine dining. French/German/Italian language expected in most kitchens.</li>
+<li><b>Salary:</b> Commis CHF 45–60k → CDP 55–75k → sous 75–95k → exec chef 110–150k+. Tax ~18–20% + mandatory insurance CHF 350–450/person/mo.</li>
+<li><b>PR:</b> C permit after <b>10 years</b> — longest on the list.</li>
+<li class="bad">❌ Quota wall + language wall + world's highest daily costs</li>
+</ul>
+<div class="note"><b>💬 In short:</b> The best kitchen pay in the world behind a double-locked door. Realistic only at exec-chef/specialist level (8+ YOE) with a luxury-brand CV — his J-1 brand helps, but not at commis level. Park it.</div>
+</div>
+
+<div class="card">
+<h4><span class="flag">🇦🇪</span> Dubai — the money sprint (chef edition)</h4>
+<ul>
+<li><b>Visa:</b> Easiest on earth — hotel employer sponsor, 2–4 weeks, no salary gate, no quota. Wife can be sponsored on his visa and work with a permit.</li>
+<li><b>Market:</b> Massive hotel/tourism sector — Jumeirah, Marriott, Atlantis, Emaar, Accor recruit commis chefs in India ROUTINELY. <span class="good">~60–75% hiring chance TODAY — his highest anywhere.</span> His J-1 US-brand year is exactly what GCC hotel recruiters shortlist.</li>
+<li><b>Salary:</b> Commis AED 3–4.5k/mo → CDP 5–8k → sous 9–14k → exec chef 25–45k. <span class="money">All tax-free + free housing + duty meals + transport at most hotels.</span></li>
+<li><b>5-yr wealth:</b> ₹25–45L single (housing covered) / <span class="money">₹60L–1.1Cr dual</span> — highest realistic for a chef couple.</li>
+<li class="bad">❌ Zero residency ever (Golden Visa needs AED 30k+/mo) · employer power absolute · commis wages plateau · 45°C summers</li>
+</ul>
+<div class="note"><b>💬 In short:</b> For a chef, Dubai flips from "money answer" to "the ONLY employer door that's actually open". Get in, get the brands on the CV, save — then jump to a PR country as a CDP, not a commis.</div>
+</div>
+
+<div class="card">
+<h4><span class="flag">🇦🇺</span> Australia — the best future, blocked door (at commis level)</h4>
+<ul>
+<li><b>Visa:</b> Chef (351311) is on the Core Skills Occupation List — but 482 sponsorship needs ~AUD 76.5k salary, <span class="bad">ABOVE what commis/CDP-1 roles pay (AUD 55–68k)</span>. The employer door only opens at sous/CDP-senior level, or via regional DAMA concessions (lower thresholds, desperate regional kitchens).</li>
+<li><b>Market:</b> Biggest reachable kitchen market (400–800 openings) — chronic national chef shortage, Sydney/Melbourne/Brisbane + regional resorts.</li>
+<li><b>Hiring chance from India:</b> ~5–10% today → <span class="mid">~15–25% with CDP title + strong J-1 references</span> (vs ~70–85% if he's already IN the country on a spouse visa — see the spouse report).</li>
+<li><b>Salary:</b> Commis AUD 55–68k → CDP 65–80k → sous 80–95k → exec chef 110–160k.</li>
+<li><b>5-yr wealth:</b> ₹0–40L after rent eats the commis salary + <span class="good">PR possible if he reaches sponsored level</span>.</li>
+<li class="bad">❌ 482 salary gate blocks commis · 2 lean years at commis pay · 15 hrs from home · no Medicare until PR</li>
+</ul>
+<div class="note"><b>💬 In short:</b> Same lesson as the pentester report, one level harsher: the future is the best on the table, but the front door is locked at commis level. He enters through the spouse door or the CDP door — not the commis door.</div>
+</div>
+
+<div class="card">
+<h4><span class="flag">🇸🇬</span> Singapore — the middle door with a rent trap</h4>
+<ul>
+<li><b>Visa:</b> S Pass — employer quota (services sector ~10% of workforce) + minimum salary SGD 3,150/mo (2025). Commis offers SGD 2,400–3,400 — <span class="mid">many fall just under the floor; must negotiate at CDP-adjacent pay.</span></li>
+<li><b>Market:</b> Deep F&amp;B scene — hotels, casino resorts (MBS/RWS), restaurants. ~25–40% chance today, ~45–60% with CDP title.</li>
+<li><b>Salary:</b> SGD 28–40k → CDP 40–55k → sous 55–75k.</li>
+<li><b>5-yr wealth:</b> ₹0–35L — <span class="bad">rent ~95–100% of take-home kills the savings story unless housing is provided.</span></li>
+<li class="bad">❌ S Pass quota + salary floor · rent eats the paycheque · PR effectively closed to Indian work-pass holders · she needs her own pass</li>
+</ul>
+<div class="note"><b>💬 In short:</b> A workable 2–4 year experience chapter ONLY if the hotel provides housing — otherwise the rent trap eats everything. Never a home.</div>
+</div>
+
+<div class="card">
+<h4><span class="flag">🇳🇿</span> New Zealand — easy later, useless now</h4>
+<ul>
+<li><b>Market:</b> Tiniest here (50–100 openings). Post-COVID hospitality shortage is real but the absolute numbers are tiny.</li>
+<li><b>Visa:</b> AEWV employers overwhelmingly want candidates already legal IN the country — <span class="bad">~3–5% offshore hiring chance.</span></li>
+<li><b>Savings:</b> Worst of the five for a chef (<span class="bad">−₹35k to +₹15k/mo</span>) — Auckland rent ~58% of commis take-home.</li>
+<li><b>PR:</b> Chef on Green List Tier 2 — residence after 2 yrs of NZ work (clean once you're IN, but getting IN is the wall).</li>
+<li class="good">✅ Works only via the spouse door (open work visa as a student's partner) — then hiring jumps to ~65–80%.</li>
+</ul>
+<div class="note"><b>💬 In short:</b> Beautiful, safe, weakest direct-hire math on the list. The spouse report is where NZ becomes interesting.</div>
+</div>
+
+<!-- ================= PART 4 ================= -->
+<h2>PART 4 — Master Decision Table (Chef, Direct-Hire Route)</h2>
+<div class="tablebox"><table>
+<tr><th></th><th>🇨🇭 Swiss</th><th>🇦🇪 Dubai</th><th>🇦🇺 Australia</th><th>🇸🇬 Singapore</th><th>🇳🇿 NZ</th></tr>
+<tr><td>Commis/CDP openings (any time)</td><td>~30–60 (EU-first)</td><td class="good">~300–600 🥇</td><td class="good">~400–800 🥇</td><td>~100–250</td><td class="bad">~50–100 😐</td></tr>
+<tr><td>YOUR chance from India today</td><td class="bad">~0–2% ❌</td><td class="good">~60–75% 🥇</td><td class="bad">~5–10% ❌</td><td class="mid">~25–40%</td><td class="bad">~3–5% ❌</td></tr>
+<tr><td>YOUR chance with CDP title + J-1 refs</td><td class="bad">~2–5% ❌</td><td class="good">~85–90% 🥇</td><td class="mid">~15–25% (DAMA only)</td><td class="good">~45–60%</td><td class="bad">~5–10%</td></tr>
+<tr><td>Gross salary (Commis 1)</td><td>CHF 45–60k*</td><td>AED 36–54k</td><td>AUD 55–68k</td><td>SGD 28–40k</td><td>NZD 50–62k</td></tr>
+<tr><td>Take-home ₹/mo</td><td class="money">₹2.9–3.8L*</td><td class="money">₹70k–1.05L</td><td>₹2.3–2.8L</td><td>₹1.5–2.1L</td><td>₹1.9–2.2L</td></tr>
+<tr><td>Savings/mo (1 income)</td><td class="mid">−₹45k to +₹80k*</td><td class="good">₹35–70k 🥇 (housing free)</td><td class="mid">₹0–30k</td><td class="bad">−₹80k to +₹20k 😱</td><td class="bad">−₹35k to +₹15k 😐</td></tr>
+<tr><td>Savings/mo (2 incomes)</td><td class="money">₹1.3–2.2L*</td><td class="good">₹1.0–1.8L 🥇</td><td class="good">₹90k–1.5L 🥈</td><td class="mid">₹50k–1.1L (if pass)</td><td class="mid">₹70k–1.2L</td></tr>
+<tr><td>5-yr wealth (2 incomes)</td><td class="money">₹80L–1.3Cr*</td><td class="good">₹60L–1.1Cr</td><td>₹55–90L (if PR track works)</td><td>₹30–65L</td><td class="bad">₹40–70L</td></tr>
+<tr><td>Real PR path</td><td class="mid">🐌 10 yrs</td><td class="bad">❌ Never</td><td class="good">✅ 482→186 once at CDP/sous level ✅</td><td class="bad">❌ Effectively closed</td><td class="mid">🐌 Green List Tier 2 (2 yrs work)</td></tr>
+<tr><td>Career ceiling (exec chef, ~10 yrs)</td><td class="good">CHF 110–150k 🥇</td><td class="good">AED 25–45k/mo tax-free</td><td class="good">AUD 110–160k</td><td>SGD 80–120k</td><td class="bad">NZD 85–120k</td></tr>
+<tr><td>J-1 USA year valued?</td><td class="mid">⚠️ Yes, but language wall</td><td class="good">✅ Very highly</td><td class="good">✅ Highly</td><td class="good">✅ Yes</td><td class="mid">✅ Yes</td></tr>
+<tr><td>Wife can work</td><td class="mid">⚠️ Own permit</td><td class="good">✅ (with permit)</td><td class="good">✅ Full rights (on partner visa)</td><td class="mid">⚠️ Own pass</td><td class="good">✅ (partner visa)</td></tr>
+<tr><td>Distance from family</td><td class="mid">⚠️ 9 hrs</td><td class="good">✅ 3 hrs</td><td class="bad">❌ 15 hrs</td><td class="good">✅ 5.5 hrs</td><td class="bad">❌ 16 hrs</td></tr>
+<tr><td>If he loses his job</td><td class="bad">❌ Exit clock</td><td class="bad">❌ 30–90 days</td><td class="mid">⚠️ Clock until PR</td><td class="mid">⚠️ 30–90 days</td><td class="mid">⚠️ Visa-dependent</td></tr>
+<tr><td>Kids' schooling later</td><td class="good">Free ✅</td><td>₹2.3–5L/yr</td><td class="good">Free after PR</td><td class="bad">₹27–40L/yr 😱</td><td class="good">Free after residence</td></tr>
+<tr><td>Language barrier</td><td class="bad">❌ German/French/Italian kitchens</td><td class="good">✅ English kitchens</td><td class="good">✅ English</td><td class="good">✅ English</td><td class="good">✅ English</td></tr>
+<tr><td>Work-life balance (kitchen reality)</td><td>★★★★</td><td>★★ (long shifts, heat)</td><td>★★★★</td><td>★★★</td><td>★★★★</td></tr>
+</table></div>
+<div class="note"><b>💬 In short:</b> Read the first three rows together — that's the whole chef game. <b>Dubai has the best hiring odds AND the best reachable savings (hotel housing), but ❌ in the PR row. Australia has the biggest kitchen market and the only clean PR, but the 482 salary gate locks the commis door — you're locked out until CDP/sous level. NZ = easiest door (spouse), weakest pay. Switzerland tops every money row but ❌❌ in the entry row.</b> No country wins all rows — that's why the strategy is sequencing, not picking.</div>
+
+<!-- ================= CONCLUSION ================= -->
+<div class="conclusion">
+<h2>🏁 CONCLUSION — Your 2 Countries + Switzerland's Place (Chef, Direct-Hire Route)</h2>
+
+<div class="pick">
+  <div class="pickcard first">
+    <h4>🥇 #1 — 🇦🇪 DUBAI / UAE <span style="color:var(--muted);font-size:.85rem">(the money + entry answer)</span></h4>
+    <p>Your <b>highest-probability offer on earth (~60–75% today, ~85–90% with a CDP title + J-1 references)</b>. Hotel pays the visa, housing, duty meals, transport — AED 3–4.5k/mo tax-free with near-zero living costs, ₹25–45L saved in 5 years single income, ₹60L–1.1Cr dual.
+    GCC hotels worship US-brand training — his J-1 year is the golden ticket here.</p>
+    <p style="margin-top:8px"><b>For a chef, Dubai flips from "money answer" (pentester report) to "the ONLY employer door actually open at commis level". Sprint here, climb to CDP, then jump to a PR country from a position of strength.</b></p>
+  </div>
+  <div class="pickcard">
+    <h4>🥈 #2 — 🇦🇺 AUSTRALIA <span style="color:var(--muted);font-size:.85rem">(the life answer — via CDP or spouse door)</span></h4>
+    <p>The only country where a successful entry gives everything: biggest reachable kitchen market (400–800 openings), Chef 351311 on the Core Skills List, PR in ~2–4 years once sponsored, wife's full work rights, exec-chef ceiling AUD 110–160k.</p>
+    <p style="margin-top:8px"><b>The catch: the employer door is locked at commis level (482 needs ~AUD 76.5k). Two keys open it — a CDP/sous title (3–5 yrs of climbing, Dubai brands accelerate this) or the spouse door (see the spouse-route report: ~70–85% hiring after landing). Hard is fixable; "closed" (Swiss quota) is not.</b></p>
+  </div>
+</div>
+
+<div class="card" style="border-color:var(--gold)">
+  <h4>🎯 Switzerland = Level-8 Unlock (~2–5% now → ~20–30% at exec-chef level)</h4>
+  <p style="font-size:.92rem">Today's near-zero chance isn't a skill verdict — it's quota law (8,500 non-EU permits/yr) plus a language wall. At executive-chef level with luxury-brand CV (Dubai 5-star + J-1 US) and basic French/German, he becomes the rare profile a Swiss hotel can justify over 450M EU citizens. <b>Park it, don't chase it yet.</b></p>
+</div>
+
+<h3>🗺️ The 3-Stage Play (Chef Edition)</h3>
+<div class="stage"><b>Stage 1 (now → 12 months, India):</b> Push to <b>CDP title</b> (the single biggest career lever — it unlocks the 482 salary gate AND doubles trial-shift value abroad) + collect J-1 reference letters from the US executive chef + basic food-safety certs. This one title move roughly doubles his odds in every country simultaneously.</div>
+<div class="stage"><b>Stage 2 (years 1–4):</b> Apply Dubai hotel groups (Jumeirah/Marriott/Atlantis/Accor) AND Australian regional-DAMA sponsors in parallel. <b>Decision rule:</b> AU sponsorship ≥ AUD 76.5k (sous/CDP-senior) → take it, done. No AU offer in ~6 months → take Dubai ≥ AED 4k, sprint 3–4 years as CDP, save, re-attack Australia from a branded CV. (If the family chooses the spouse route instead — see the spouse report — Australia flips to #1 immediately.)</div>
+<div class="stage"><b>Stage 3 (years 6–8+):</b> With AU PR/passport (or ₹60L–1Cr from Dubai) + sous/exec-sous title → <b>knock on Switzerland's door</b> (luxury hotels, alpine resorts). Chance goes from ~2% to ~20–30% — and the payoff (CHF 110–150k, the best kitchen money on earth) is the top prize in this document.</div>
+
+<div class="oneline">💡 One-line version: Dubai buys the brands, Australia gives the home, Switzerland crowns the career — in that order. Same map as the pentester; the chef just climbs one more ladder rung first.</div>
+
+<p class="disc"><b>Honesty note:</b> These are realistic market estimates as of late 2025/early 2026 — not official statistics. Visa thresholds (AU 482 ~AUD 76.5k, SG S Pass floor SGD 3,150, Swiss quotas, NZ Green List) are indexed and change yearly. Verify on official sites: immi.homeaffairs.gov.au · mom.gov.sg · sem.admin.ch · immigration.govt.nz · government.ae.
+Kitchen wages vary hugely by hotel tier and city — the housing/meals subsidy is the single biggest variable for commis chefs (it can equal 40–60% of the package). Before deciding, message 3–4 Indian chefs working in Dubai/Sydney/Singapore on LinkedIn and ask: "How did you get in?" and "Would they hire a Commis 1 from India today?" One real kitchen conversation beats any analysis — including this one.<br><br>
+His J-1 US year already puts him ahead of most 3-YOE commis chefs globally. This roadmap just turns that edge into doors, in the right order. 👨‍🍳→🌍</p>
+</div>
+
+</div>
+</body>
+</html>
